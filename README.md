@@ -20,9 +20,24 @@ Ceferino, L., Yi, Y., Li, W., Merino, Y., Moya, L., Shoaf, K., & So, E. (2026). 
 
 ## Code and Data
 
-The research code and data needed to reproduce the study are publicly archived in NSF DesignSafe.
+The research code, data, and computational workflow are publicly archived in NSF DesignSafe.
 
 **[Access the code and data on DesignSafe](https://doi.org/10.17603/ds2-kv4c-db15)**
+
+The archive includes:
+
+- Code workflow and documentation
+- Collapse volume ratio modeling
+- Collapse volume ratio dataset
+- Fatality rate outputs
+
+### Data Citation
+
+Ceferino, L., & Yi, Y. (2025). Collapse Volume Ratio and Fatality Rate Modeling, in Collapse Volume Ratio - Reinforced Concrete Moment Frame Buildings. DesignSafe-CI.
+
+https://doi.org/10.17603/ds2-kv4c-db15
+
+The DesignSafe archive is listed under the Open Data Commons Attribution (ODC-By) license.
 
 ## Funding
 
